@@ -1,0 +1,101 @@
+{
+  "disney": {
+    "title": "Disney",
+    "folder": "images/disney",
+    "images": [
+      {
+        "src": "images/disney/20281208-rouky_and_fox_jouant.png",
+        "alt": "20281208 Rouky And Fox Jouant",
+        "description": "Rox and Rouky en train de s'amuserdans la prairie"
+      },
+      {
+        "src": "images/disney/20281208-king_lion_jouant.png",
+        "alt": "20281208 King Lion Jouant",
+        "description": "Simba qui joue dans une Oasis"
+      },
+      {
+        "src": "images/disney/20281208-cinderella_juste_avant_minuit.png",
+        "alt": "20281208 Cinderella Juste Avant Minuit",
+        "description": "Cendrillon paratant du bal juste avant les 12 coup de minuit"
+      },
+      {
+        "src": "images/disney/20261208-pochantas_naviguant.png",
+        "alt": "20261208 Pochantas Naviguant",
+        "description": "Pochantas naviguant le long du fleuve sur sa barque"
+      }
+    ]
+  },
+  "manga": {
+    "title": "Japon/Manga",
+    "folder": "images/manga",
+    "images": [
+      {
+        "src": "images/manga/20281209-totoro_in_forest.png",
+        "alt": "20281209 Totoro In Forest",
+        "description": "Totoro se balladant dans la fôret et rencontrant son ami l'abeille"
+      },
+      {
+        "src": "images/manga/20281208-melodef_joue-bord-eau.png",
+        "alt": "20281208 Melodef Joue Bord Eau",
+        "description": "Création inspirée par My Melody - Un moment de détente au bord de l'eau dans un univers plein de douceur."
+      },
+      {
+        "src": "images/manga/20261209-pikachu_graveyard.png",
+        "alt": "20261209 Pikachu Graveyard",
+        "description": "Pikachu s'entraine a lancer des attaque ressurection au cimetière"
+      }
+    ]
+  },
+  "paques": {
+    "title": "Printemps/Pâques",
+    "folder": "images/printemps",
+    "images": [
+      {
+        "src": "images/printemps/20281208-tinkerbell_atelier.png",
+        "alt": "20281208 Tinkerbell Atelier",
+        "description": "Tinkerbell dans son atelier - La fée Clochette créative dans son univers féerique de préparation printanière."
+      }
+    ]
+  },
+  "automne-halloween": {
+    "title": "Automne/Halloween",
+    "folder": "images/automne",
+    "images": []
+  },
+  "hivers-noel": {
+    "title": "Hiver/Noël",
+    "folder": "images/hiver",
+    "images": [
+      {
+        "src": "images/hiver/20281208-winny_prepare-noel.png",
+        "alt": "20281208 Winny Prepare Noel",
+        "description": "Winnie l'Ourson prépare Noël - Le tendre ourson se met à la préparation des douceurs de Noël."
+      },
+      {
+        "src": "images/hiver/20281208-tinkerbell_noel.png",
+        "alt": "20281208 Tinkerbell Noel",
+        "description": "Tinkerbell à Noël - La fée Clochette illumine les fêtes de Noël de sa magie scintillante."
+      },
+      {
+        "src": "images/hiver/20281208-stych_pret-pour-noel.png",
+        "alt": "20281208 Stych Pret Pour Noel",
+        "description": "Stitch prêt pour Noël - L'extra-terrestre préféré adopte les traditions de Noël avec son humour unique."
+      },
+      {
+        "src": "images/hiver/20281208-mickey_prepare-noel.png",
+        "alt": "20281208 Mickey Prepare Noel",
+        "description": "Mickey prépare Noël - Le célèbre souris s'active pour que la magie de Noël soit au rendez-vous."
+      },
+      {
+        "src": "images/hiver/20281208-frozen_prepare-noel.png",
+        "alt": "20281208 Frozen Prepare Noel",
+        "description": "Frozen prépare Noël - Elsa et Anna se mettent à la préparation des fêtes hivernales avec magie et enchantement."
+      },
+      {
+        "src": "images/hiver/20281208-angel_vient-passer-vacance-noel.png",
+        "alt": "20281208 Angel Vient Passer Vacance Noel",
+        "description": "Angel vient passer les vacances de Noël - La petite fée Disney célèbre les fêtes de fin d'année en compagnie d'amis."
+      }
+    ]
+  }
+}

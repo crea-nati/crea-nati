@@ -1,0 +1,14 @@
+# Fichiers système Windows
+*Zone.Identifier
+Thumbs.db
+desktop.ini
+
+# Node.js (si un jour on ajoute des dépendances)
+node_modules/
+package-lock.json
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
